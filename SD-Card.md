@@ -1,0 +1,1 @@
+[SD Card Specification](https://www.sdcard.org/downloads/pls/simplified_specs/part1_410.pdf)
